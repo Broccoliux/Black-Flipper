@@ -153,7 +153,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0453ae37-c795-4474-a1ed-86c5afe3c4cd")
-		(at 211.77 83.51)
+		(at 325.77 94.25)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R_BOOT1"
@@ -849,7 +849,7 @@
 	(footprint "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
 		(layer "F.Cu")
 		(uuid "0907a96c-cb8a-4093-aa44-47b98b0f0f1a")
-		(at 240 100.76)
+		(at 126.5 152.5)
 		(descr "QFN, 56 Pin (https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf#page=41)")
 		(tags "QFN NoLead")
 		(property "Reference" "U1"
@@ -3852,7 +3852,7 @@
 	(footprint "Button_Switch_SMD:SW_SPST_B3U-1000P"
 		(layer "F.Cu")
 		(uuid "18f65f70-9858-4cff-ad30-cfa65c06a460")
-		(at 230 94)
+		(at 344 104.74)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
 		(property "Reference" "SW2"
@@ -5382,7 +5382,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "221e14ea-65fd-41fa-bfa9-71342ac73d60")
-		(at 228.725 54.58)
+		(at 116 146.5)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor handsolder")
 		(property "Reference" "L1"
@@ -5542,13 +5542,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "22e9ab3a-0bb6-4332-933b-c070487c27ac")
-		(at 202.75 66)
+		(at 111.8625 157.57)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "f1dcdcdf-c83c-4585-b398-003ff86cdd16")
+			(uuid "0467d213-9f53-45dc-aee7-d78ae8044861")
 			(effects
 				(font
 					(size 1 1)
@@ -5559,7 +5559,7 @@
 		(property "Value" "100nf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "55a1ad3c-c8fe-48b6-843c-80b83b63f049")
+			(uuid "7a0e78db-f6fb-4569-a55a-0df66a11f7cc")
 			(effects
 				(font
 					(size 1 1)
@@ -5571,7 +5571,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ec5e163-d406-49aa-a7f9-297bc1665f6e")
+			(uuid "f5571530-56ba-409b-852e-9b441944480a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5582,7 +5582,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "124af6a1-990c-4f8e-afb5-f19682fec0e3")
+			(uuid "9abc3e64-c6c1-471c-9853-d680620bc9c7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6808,7 +6808,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "276ab9bf-8fd0-4abd-89ef-5e5b2e6b9938")
-		(at 202.75 79.5)
+		(at 316.75 90.24)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C15"
@@ -7709,7 +7709,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2eed691b-9335-44e1-a728-1eae21053f84")
-		(at 211.84 88.49)
+		(at 325.84 99.23)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R_G46"
@@ -8025,7 +8025,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "301371a0-2d93-49d1-ada7-d82c1e239b48")
-		(at 202.75 75.5)
+		(at 316.75 86.24)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C13"
@@ -9723,13 +9723,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "3bdd498c-73aa-4ee8-8a21-d5e09f9da4a8")
-		(at 202.625 52.7)
+		(at 111.7375 144.19)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C1"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "c80a61ce-5926-4a45-bde1-c25ad6f0a353")
+			(uuid "930d97c1-5d6e-464a-bcea-e0f88630a0a7")
 			(effects
 				(font
 					(size 1 1)
@@ -9740,7 +9740,7 @@
 		(property "Value" "100nf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "9b186b74-1dca-4649-a611-ede25c76c0ce")
+			(uuid "6ad75d65-1c40-4cb1-a1e5-5f6c2a608320")
 			(effects
 				(font
 					(size 1 1)
@@ -9752,7 +9752,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1494a05e-8b09-4449-8e83-0306698d0511")
+			(uuid "34909b99-fa6f-4972-8675-b888b26d74b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9763,7 +9763,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f8e54dc1-80c5-4727-87ed-436ec388bf4d")
+			(uuid "7de6270c-4353-4328-96b0-ae9ddc73e638")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10306,7 +10306,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "402e3dc9-d6bc-4fa3-b939-cbc13ddc1487")
-		(at 211.795 85.26)
+		(at 325.795 96)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R_EN1"
@@ -14001,13 +14001,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5d9f086a-f301-4fc7-8d98-94d19db89c93")
-		(at 202.75 62.01)
+		(at 111.8625 153.58)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "5b8d9e9a-7362-47b9-a020-150f46b331eb")
+			(uuid "328eff22-15a9-46ef-aeaa-e710293e61c8")
 			(effects
 				(font
 					(size 1 1)
@@ -14018,7 +14018,7 @@
 		(property "Value" "100nf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "0844e2d0-61a5-469c-83ef-c52a36d10b8f")
+			(uuid "50450fb7-051a-4953-bff1-d90731ffb635")
 			(effects
 				(font
 					(size 1 1)
@@ -14030,7 +14030,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7eccd05-41a8-42fe-9fe2-80bdd531876e")
+			(uuid "bd4a948e-f6c1-440d-9d6f-67191c53e1cb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14041,7 +14041,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "55e48af6-5b69-4a25-8e01-65d9046d2d65")
+			(uuid "bbe32346-bf8c-44f8-9c12-ccea693f9113")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14159,7 +14159,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5df0befe-f8e6-4dda-9051-19af7da3425d")
-		(at 202.455 85.26)
+		(at 316.455 96)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
@@ -15406,7 +15406,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "68b5b869-da87-4bf2-a790-2a004e5db752")
-		(at 228.85 60.5)
+		(at 342.85 71.24)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor handsolder")
 		(property "Reference" "L4"
@@ -16214,7 +16214,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6dedb91c-d225-4fb9-b8d6-f52fb0de6510")
-		(at 202.75 70)
+		(at 316.75 80.74)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C10"
@@ -16372,13 +16372,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6e1b3c90-a7ce-4ea8-948b-b1db152f4cd7")
-		(at 202.625 54.58)
+		(at 111.7375 146.07)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "cd43b8f7-9e77-43b1-853b-1e3f9520ccdb")
+			(uuid "6f6457c8-0607-490c-9ee4-d9a32db969f0")
 			(effects
 				(font
 					(size 1 1)
@@ -16389,7 +16389,7 @@
 		(property "Value" "100nf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "62dae4f8-4f10-4e56-ace7-5b7c7b5e3ccc")
+			(uuid "ad13630d-801b-436f-adbe-b24c0c70307d")
 			(effects
 				(font
 					(size 1 1)
@@ -16401,7 +16401,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ced99d95-d272-4aa2-bbfe-7d258e82bbb0")
+			(uuid "18ddec83-0fc2-4331-9791-e22d93db1e87")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16412,7 +16412,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b2c8306-e490-4580-9996-b323abff509a")
+			(uuid "19569d4d-8f6a-473f-9f43-adce7752347e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16530,7 +16530,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6e997907-d80b-49fb-96c9-3e9924b0e8df")
-		(at 202.565 90)
+		(at 316.565 100.74)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
@@ -17357,7 +17357,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "776e5db4-5ba0-42d3-8ed7-e729d565d154")
-		(at 202.5 88.49)
+		(at 316.5 99.23)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -18333,7 +18333,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7f0eb14e-aa9c-4e14-bf0e-a70eafa1f5f9")
-		(at 202.565 91.23)
+		(at 316.565 101.97)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
@@ -18649,13 +18649,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "80c62e87-f681-4cdf-82fc-fa1996c6ad2e")
-		(at 202.75 58.48)
+		(at 111.8625 150.05)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C4"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "79c52209-69be-43ec-8447-012e5d647956")
+			(uuid "b54a6920-c6eb-45bb-a2df-5740b57b16b6")
 			(effects
 				(font
 					(size 1 1)
@@ -18666,7 +18666,7 @@
 		(property "Value" "10uf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "06d3e9a4-8e0f-451e-8f64-0abafa34bcb9")
+			(uuid "12f1a248-dffd-4d7b-b22d-0c4f3d3087bd")
 			(effects
 				(font
 					(size 1 1)
@@ -18678,7 +18678,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c1273b30-0081-485f-8f90-b9359f19d853")
+			(uuid "d11a7694-2548-4add-b3e3-b25ef6031766")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18689,7 +18689,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d637826b-f8e2-4d1e-91b1-3a89026f7f41")
+			(uuid "959d3053-8b59-4927-92e6-07896391749a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19755,7 +19755,7 @@
 	(footprint "RF_GPS:ublox_MAX"
 		(layer "F.Cu")
 		(uuid "8461c69a-628b-43a7-bfb1-a34c47901b57")
-		(at 149.25 49.8)
+		(at 171.5 67)
 		(descr "ublox MAX 6/7/8, (https://www.u-blox.com/sites/default/files/MAX-8-M8-FW3_HardwareIntegrationManual_%28UBX-15030059%29.pdf)")
 		(tags "GPS ublox MAX 6/7/8")
 		(property "Reference" "U8"
@@ -21139,7 +21139,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8e17e7fb-eee6-443a-925c-9f854e5333e3")
-		(at 202.75 73.5)
+		(at 316.75 84.24)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C12"
@@ -21297,13 +21297,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8fb563bb-cd2f-43ce-9dd2-b7b2b4edf702")
-		(at 206.975 52.7)
+		(at 115.8625 144)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C16"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "f3f4fc8c-6d43-494d-88bb-7eaf22018f8b")
+			(uuid "59ddcfd2-b0a2-4d9e-ae45-abfe3c0f47be")
 			(effects
 				(font
 					(size 1 1)
@@ -21314,7 +21314,7 @@
 		(property "Value" "0.1uf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "82e8d92e-ec67-45bd-bc66-c985823016f7")
+			(uuid "65ffb70e-0737-4bf4-b08b-a3aa1e51de7e")
 			(effects
 				(font
 					(size 1 1)
@@ -21326,7 +21326,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "520c04f1-7eb9-49f0-bb17-5026ade8a65e")
+			(uuid "507c1b50-4fa7-4f6c-abd6-591858e5547a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21337,7 +21337,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df4b671a-3e4c-4eb2-8d34-fc175933c97b")
+			(uuid "033c080b-8b45-4388-8e03-403137e1c053")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21613,7 +21613,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "947140db-a8e7-46f0-ba2a-beb73e01f28b")
-		(at 224.5 98.5)
+		(at 338.5 109.24)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D1"
@@ -22051,7 +22051,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "959b7e2e-8ac2-4838-843c-00ef8fc84784")
-		(at 202.75 72)
+		(at 316.75 82.74)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C11"
@@ -22209,7 +22209,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "95af3221-57bf-42cf-93ad-ade7c6d41bd5")
-		(at 228.85 56.59)
+		(at 342.85 67.33)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor handsolder")
 		(property "Reference" "L2"
@@ -22982,13 +22982,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9c39597d-131b-4e42-97a4-fc612312d8c9")
-		(at 202.75 60.5)
+		(at 111.8625 152.07)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "3ae1ee21-0d3f-4a9d-a5d0-7382fa590f3b")
+			(uuid "03324253-8047-48a5-9b08-0e741b2f8c6a")
 			(effects
 				(font
 					(size 1 1)
@@ -22999,7 +22999,7 @@
 		(property "Value" "1uf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "e6c2fbb8-ab90-4a1f-b0f2-a69c9cde837f")
+			(uuid "410d77c2-d9be-4279-84f4-d4bfaa255d12")
 			(effects
 				(font
 					(size 1 1)
@@ -23011,7 +23011,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b431a483-d6ca-484f-a85b-ad00118a5252")
+			(uuid "349d10ac-bb36-4589-832c-5d6585ee6bbc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23022,7 +23022,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01a5767c-b502-4fad-87e5-a5857e5a743d")
+			(uuid "02a99ee0-4459-4e2b-8bed-12f2b5af612f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23140,13 +23140,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a0339b02-f0c3-4f66-bb8b-123626b5efdf")
-		(at 202.75 56.59)
+		(at 111.8625 148.08)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C3"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "f752c9f4-3224-41d0-b07a-eae3d52f3f04")
+			(uuid "d902177e-b48b-4cbf-9c51-ff0276043edf")
 			(effects
 				(font
 					(size 1 1)
@@ -23157,7 +23157,7 @@
 		(property "Value" "0.1uf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "a429793f-6e0f-4552-8c0d-9234d2435e9e")
+			(uuid "c4b777da-bfc0-4997-9fad-8ccedfd0d865")
 			(effects
 				(font
 					(size 1 1)
@@ -23169,7 +23169,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5d1c8be-6b95-4d83-87f3-d15e5e4b5278")
+			(uuid "af27c19d-7a3c-40c3-be57-7bfbdebad517")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23180,7 +23180,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "baccbafb-717f-4c91-b185-aee92d526b5a")
+			(uuid "0988d870-b07a-440a-8996-e4f8247263be")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23932,13 +23932,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a7e444d1-5a3a-4c0d-ab9b-82b3bd350a75")
-		(at 202.75 63.93)
+		(at 111.8625 155.5)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "f58bf97f-053c-47b4-948d-0c28533effd9")
+			(uuid "b0bb7c69-a9f3-4a6f-95c9-5d531b8867f6")
 			(effects
 				(font
 					(size 1 1)
@@ -23949,7 +23949,7 @@
 		(property "Value" "100nf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "5900cdc0-7fb4-4956-8b22-179cb5fa2782")
+			(uuid "d06e38b2-1dc1-4fed-96f0-995acdf4cc31")
 			(effects
 				(font
 					(size 1 1)
@@ -23961,7 +23961,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "565f27c7-b0db-48a2-b11d-1e059a2625be")
+			(uuid "f981f430-f5c6-458a-8f16-f81b27516fd7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23972,7 +23972,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7abbf823-e921-45c7-894f-c2e74dd5b28e")
+			(uuid "1179e893-eceb-4e65-9fc0-eb3f68900310")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25325,7 +25325,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ad98c8a4-3f1c-4747-90c0-8cc3d1395a8e")
-		(at 224.3625 77.5)
+		(at 338.3625 88.24)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C_EN1"
@@ -27763,7 +27763,7 @@
 	(footprint "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 		(layer "F.Cu")
 		(uuid "be7d541a-a5c4-4257-9634-84de112b2cf8")
-		(at 246.725 55.025 180)
+		(at 360.725 65.765 180)
 		(descr "Hirose U.FL Coaxial (https://www.hirose.com/en/product/document?clcode=CL0331-0472-2-01&productname=U.FL-R-SMT-1(01)&series=U.FL&documenttype=2DDrawing&lang=en&documentid=0000940668)")
 		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "PCB_ANT1"
@@ -28122,7 +28122,7 @@
 			)
 			(polygon
 				(pts
-					(xy 245.625 55.975) (xy 247.715 55.975) (xy 247.715 54.075) (xy 245.625 54.075)
+					(xy 359.625 66.715) (xy 361.715 66.715) (xy 361.715 64.815) (xy 359.625 64.815)
 				)
 			)
 		)
@@ -29880,7 +29880,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d083e128-1efb-4673-817a-363cb50193d5")
-		(at 228.85 58.48)
+		(at 342.85 69.22)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor handsolder")
 		(property "Reference" "L3"
@@ -32209,7 +32209,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d7a82a78-4e92-4864-89e3-52aca73e4add")
-		(at 202.455 87)
+		(at 316.455 97.74)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -32367,7 +32367,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d8f2ce46-e925-4ec5-8cbd-da7e25a715a9")
-		(at 202.6125 77.5)
+		(at 316.6125 88.24)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C14"
@@ -32525,7 +32525,7 @@
 	(footprint "Button_Switch_SMD:SW_SPST_B3U-1000P"
 		(layer "F.Cu")
 		(uuid "dac1bc14-e7ec-41ec-8631-1295d4144c45")
-		(at 230.045 90.59)
+		(at 344.045 101.33)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
 		(property "Reference" "SW1"
@@ -34704,7 +34704,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e445ca0f-af0b-4b3d-8e0f-d00f260f00b6")
-		(at 202.43 83.51)
+		(at 316.43 94.25)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
@@ -36286,13 +36286,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "eb7ce2f1-8731-4cca-9280-c33b1c8d9104")
-		(at 202.75 68)
+		(at 111.8625 159.57)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C9"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "888377a7-b9a1-4d0c-9324-3f771a0a8aca")
+			(uuid "08061a63-9791-4249-86a6-183257738e27")
 			(effects
 				(font
 					(size 1 1)
@@ -36303,7 +36303,7 @@
 		(property "Value" "1uf"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "828bc474-8cd6-4d37-a5f3-1f236ccdfb0c")
+			(uuid "bc69c40e-39c5-44c4-bc71-778db14d4481")
 			(effects
 				(font
 					(size 1 1)
@@ -36315,7 +36315,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6737a547-475d-4bb8-b53a-b3efdc5c38f8")
+			(uuid "26f0cc27-6e81-4877-a2cf-62d476b7f9db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36326,7 +36326,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eefcdeed-9389-4ae1-a3ef-2b5d6c590b25")
+			(uuid "b1122bca-bef5-4038-aced-b1fd1dc9feb1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37552,7 +37552,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f9cd52a5-4514-4e57-a2b2-ef571af77bec")
-		(at 211.795 87)
+		(at 325.795 97.74)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R_G45"
@@ -38586,7 +38586,7 @@
 	(footprint "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
 		(layer "F.Cu")
 		(uuid "ff506261-2e84-432e-81c8-bb4be7d5b6fe")
-		(at 252.8 86.71)
+		(at 366.8 97.45)
 		(descr "SMD2016/4, Crystal, 2.0x1.6mm package, SMD, http://www.q-crystal.com/upload/5/2015552223166229.pdf")
 		(property "Reference" "Y1"
 			(at 0 -2 0)
@@ -38761,104 +38761,84 @@
 		)
 	)
 	(gr_line
-		(start 123 45.5)
-		(end 126 42.5)
+		(start 94 149.5)
+		(end 106.5 137)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "933b553e-ab43-4100-9701-7271d2fad8f7")
+		(uuid "1a1176d1-1ca9-461b-ac64-4683553c616d")
 	)
 	(gr_line
-		(start 123 51)
-		(end 123 45.5)
+		(start 106.5 137)
+		(end 112.5 137)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "0c2001f5-a97d-4669-8955-4a79b4b410fc")
+		(uuid "59d65fc8-5b5b-4a6c-a164-d3e7a35a6958")
 	)
 	(gr_line
-		(start 126 42.5)
-		(end 131 42.5)
+		(start 112.5 137)
+		(end 213 137)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "55cda2ac-3fe0-4695-901e-5a1147600a74")
+		(uuid "d27a03f9-aecc-4d46-8565-0e12df882dd0")
 	)
 	(gr_line
-		(start 130 58)
-		(end 123 51)
+		(start 117.5 173)
+		(end 94 149.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "32108c96-156d-4157-bb15-e1eb9ab341ca")
+		(uuid "29bc7244-92cc-462f-8f53-88007eb40676")
 	)
 	(gr_line
-		(start 131 42.5)
-		(end 168.5 42.5)
+		(start 213 137)
+		(end 233 157)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "0d2a9c14-1174-43aa-8d8f-89fa5d4c996e")
+		(uuid "6a4e1fa3-aef3-4504-adda-4fcac3e7721e")
 	)
 	(gr_line
-		(start 168.5 42.5)
-		(end 172.5 46.5)
+		(start 221.5 173)
+		(end 117.5 173)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "8545e120-21fc-44b2-a895-6a1e2ac2a778")
+		(uuid "d4c1e281-32e0-4729-b041-579768b00ae0")
 	)
 	(gr_line
-		(start 172.5 46.5)
-		(end 176.5 50.5)
+		(start 233 157)
+		(end 233 161.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "6380226e-2407-458d-b61b-e05478820b69")
+		(uuid "fb890413-4583-4d1a-a34b-3c2daca296a4")
 	)
 	(gr_line
-		(start 174.5 58)
-		(end 130 58)
+		(start 233 161.5)
+		(end 221.5 173)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "8a43b579-34d4-4f8f-89dd-a333566cb189")
-	)
-	(gr_line
-		(start 176.5 50.5)
-		(end 176.5 56)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "0cafa795-d275-43f3-9923-ca00ece33ad3")
-	)
-	(gr_line
-		(start 176.5 56)
-		(end 174.5 58)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "3d378071-0bf1-46b8-981e-3316839f0a6b")
+		(uuid "524758eb-0b29-48a4-bc28-96cb420f7ac0")
 	)
 	(embedded_fonts no)
 )
