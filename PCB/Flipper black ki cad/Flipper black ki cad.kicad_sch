@@ -25340,7 +25340,7 @@
 			)
 		)
 	)
-	(global_label "I2C_SDA"
+	(global_label "12C_SDA"
 		(shape input)
 		(at 182.88 107.95 0)
 		(fields_autoplaced yes)
@@ -25352,7 +25352,7 @@
 		)
 		(uuid "a0305221-d238-4ce8-a8d2-a374dbb5c0d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.4852 107.95 0)
+			(at 194.0899 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
