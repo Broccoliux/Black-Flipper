@@ -1,0 +1,298 @@
+{
+ "erc": {
+  "ts": "2026-12-23T00:34:52",
+  "revision": "712f74556d5b11dd",
+  "signatures": [
+   "/|endpoint_off_grid|Symbol pin or wire end off connection grid|Horizontal Wire, ",
+   "/|endpoint_off_grid|Symbol pin or wire end off connection grid|Horizontal Wire, ",
+   "/|endpoint_off_grid|Symbol pin or wire end off connection grid|Symbol P1 Pin 2 [2, Passive, Line]",
+   "/|four_way_junction|Four items connected at 2070100, 3835400|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 2514600, 4102100|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 3340100, 4064000|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 3937000, 2463800|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 4635500, 1117600|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 546100, 2514600|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 571500, 2514600|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 596900, 2514600|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 622300, 2514600|Horizontal Wire, |Vertical Wire, ",
+   "/|four_way_junction|Four items connected at 673100, 2514600|Vertical Wire, |Vertical Wire, ",
+   "/|multiple_net_names|GPS_RXD|TP_UART_RX",
+   "/|pin_not_connected|Pin not connected|Symbol Q2 Pin 8 [~, Passive, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol #PWR Pin 1 [Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol #PWR Pin 1 [Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol #PWR Pin 1 [Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U1 Pin 2 [VDD3P3, Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U20 Pin 6 [~{CTRL/}VDD, Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U7 Pin 5 [TVDD, Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U7 Pin 8 [AVDD, Power input, Line]",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U8 Pin 6 [V_BCKP, Power input, Line]",
+   "/|single_global_label|Global label only appears once in the schematic|Global Label 'GPIO45_STRAP'",
+   "/|single_global_label|Global label only appears once in the schematic|Global Label 'GPIO46_STRAP'",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'BGA725L6E6327'|Symbol U10 [BGA725L6]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'CC1101 real'|Symbol U3 [CC1101]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'FS8205A'|Symbol Q2 [FS8205A]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'KiCad_Package coil'|Symbol AE1 [Antenna_Loop]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'MEM2067-02-180-00-A_REVB'|Symbol J1 [Micro_SD_Card_Det2]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PE4259'|Symbol U20 [PE4259]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PESD5V0L4UG_115'|Symbol U16 [PESD5V0L4UG,115]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW3 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW4 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW5 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW6 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW7 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW8 [SW_Push]",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'SX1262IMLTRT'|Symbol U19 [SX1262IMLTRT]",
+   "/|lib_symbol_issues|The current configuration does not include the symbol library 'Flipper Black Custom'|Symbol U1 [ESP32-S3]",
+   "/|lib_symbol_issues|The symbol library 'BGA725L6' was not found at 'F:/Downloads/BGA725L6/BGA725L6.lib'|Symbol U10 [BGA725L6]",
+   "/|lib_symbol_issues|The symbol library 'CC1101' was not found at 'F:/Downloads/CC1101/CC1101.lib'|Symbol U3 [CC1101]",
+   "/|lib_symbol_issues|The symbol library 'FS8205A' was not found at 'F:/Downloads/FS8205A/FS8205A.lib'|Symbol Q2 [FS8205A]",
+   "/|lib_symbol_issues|The symbol library 'JST-2' was not found at 'F:/Downloads/PHR-2/PHR-2.lib'|Symbol P1 [PHR-2]",
+   "/|lib_symbol_issues|The symbol library 'PE4259' was not found at 'F:/Downloads/PE4259/PE4259.lib'|Symbol U20 [PE4259]",
+   "/|lib_symbol_issues|The symbol library 'PESD5V0L4UG_115' was not found at 'F:/Downloads/PESD5V0L4UG_115/PESD5V0L4UG_115.lib'|Symbol U16 [PESD5V0L4UG,115]",
+   "/|lib_symbol_mismatch|Symbol 'AP2112K-3.3' doesn't match copy in library 'Regulator_Linear'|Symbol U17 [AP2112K-3.3]",
+   "/|lib_symbol_mismatch|Symbol 'Crystal_GND24' doesn't match copy in library 'Device'|Symbol Y1 [Crystal_GND24]",
+   "/|lib_symbol_mismatch|Symbol 'Crystal_GND24' doesn't match copy in library 'Device'|Symbol Y2 [Crystal_GND24]",
+   "/|lib_symbol_mismatch|Symbol 'MAX-M8Q' doesn't match copy in library 'RF_GPS'|Symbol U8 [MAX-M8Q]",
+   "/|lib_symbol_mismatch|Symbol 'MCP23017x-x-SS' doesn't match copy in library 'Interface_Expansion'|Symbol U13 [MCP23017x-x-SS]",
+   "/|lib_symbol_mismatch|Symbol 'SAFFB1G58KA0F0A' doesn't match copy in library 'Filter'|Symbol FL1 [SAFFB1G58KA0F0A]",
+   "/|lib_symbol_mismatch|Symbol 'SX1262IMLTRT' doesn't match copy in library 'RF'|Symbol U19 [SX1262IMLTRT]"
+  ],
+  "messages": {
+   "/|endpoint_off_grid|Symbol pin or wire end off connection grid|Horizontal Wire, ": "Symbol pin or wire end off connection grid",
+   "/|endpoint_off_grid|Symbol pin or wire end off connection grid|Symbol P1 Pin 2 [2, Passive, Line]": "Symbol pin or wire end off connection grid \u2014 P1.2",
+   "/|four_way_junction|Four items connected at 2070100, 3835400|Horizontal Wire, |Vertical Wire, ": "Four items connected at 2070100, 3835400",
+   "/|four_way_junction|Four items connected at 2514600, 4102100|Horizontal Wire, |Vertical Wire, ": "Four items connected at 2514600, 4102100",
+   "/|four_way_junction|Four items connected at 3340100, 4064000|Horizontal Wire, |Vertical Wire, ": "Four items connected at 3340100, 4064000",
+   "/|four_way_junction|Four items connected at 3937000, 2463800|Horizontal Wire, |Vertical Wire, ": "Four items connected at 3937000, 2463800",
+   "/|four_way_junction|Four items connected at 4635500, 1117600|Horizontal Wire, |Vertical Wire, ": "Four items connected at 4635500, 1117600",
+   "/|four_way_junction|Four items connected at 546100, 2514600|Horizontal Wire, |Vertical Wire, ": "Four items connected at 546100, 2514600",
+   "/|four_way_junction|Four items connected at 571500, 2514600|Horizontal Wire, |Vertical Wire, ": "Four items connected at 571500, 2514600",
+   "/|four_way_junction|Four items connected at 596900, 2514600|Horizontal Wire, |Vertical Wire, ": "Four items connected at 596900, 2514600",
+   "/|four_way_junction|Four items connected at 622300, 2514600|Horizontal Wire, |Vertical Wire, ": "Four items connected at 622300, 2514600",
+   "/|four_way_junction|Four items connected at 673100, 2514600|Vertical Wire, |Vertical Wire, ": "Four items connected at 673100, 2514600",
+   "/|multiple_net_names|GPS_RXD|TP_UART_RX": "Both GPS_RXD and TP_UART_RX are attached to the same items; GPS_RXD will be used in the netlist \u2014 label GPS_RXD, label TP_UART_RX [escalated: two different net ",
+   "/|pin_not_connected|Pin not connected|Symbol Q2 Pin 8 [~, Passive, Line]": "Pin not connected \u2014 Q2.8",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol #PWR Pin 1 [Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 #PWR03.1 (net GND)",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U1 Pin 2 [VDD3P3, Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 U1.2 (net Net-(C3-Pad1))",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U20 Pin 6 [~{CTRL/}VDD, Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 U20.6 (net Net-(U20-~{CTRL{slash}}VDD))",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U7 Pin 5 [TVDD, Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 U7.5 (net Net-(U7-TVDD))",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U7 Pin 8 [AVDD, Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 U7.8 (net Net-(U7-AVDD))",
+   "/|power_pin_not_driven|Input Power pin not driven by any Output Power pins|Symbol U8 Pin 6 [V_BCKP, Power input, Line]": "Input Power pin not driven by any Output Power pins \u2014 U8.6 (net Net-(U8-V_BCKP))",
+   "/|single_global_label|Global label only appears once in the schematic|Global Label 'GPIO45_STRAP'": "Global label only appears once in the schematic \u2014 label GPIO45_STRAP",
+   "/|single_global_label|Global label only appears once in the schematic|Global Label 'GPIO46_STRAP'": "Global label only appears once in the schematic \u2014 label GPIO46_STRAP",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'BGA725L6E6327'|Symbol U10 [BGA725L6]": "The current configuration does not include the footprint library 'BGA725L6E6327' \u2014 U10",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'CC1101 real'|Symbol U3 [CC1101]": "The current configuration does not include the footprint library 'CC1101 real' \u2014 U3",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'FS8205A'|Symbol Q2 [FS8205A]": "The current configuration does not include the footprint library 'FS8205A' \u2014 Q2",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'KiCad_Package coil'|Symbol AE1 [Antenna_Loop]": "The current configuration does not include the footprint library 'KiCad_Package coil' \u2014 AE1",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'MEM2067-02-180-00-A_REVB'|Symbol J1 [Micro_SD_Card_Det2]": "The current configuration does not include the footprint library 'MEM2067-02-180-00-A_REVB' \u2014 J1",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PE4259'|Symbol U20 [PE4259]": "The current configuration does not include the footprint library 'PE4259' \u2014 U20",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PESD5V0L4UG_115'|Symbol U16 [PESD5V0L4UG,115]": "The current configuration does not include the footprint library 'PESD5V0L4UG_115' \u2014 U16",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW3 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW3",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW4 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW4",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW5 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW5",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW6 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW6",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW7 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW7",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'|Symbol SW8 [SW_Push]": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons' \u2014 SW8",
+   "/|footprint_link_issues|The current configuration does not include the footprint library 'SX1262IMLTRT'|Symbol U19 [SX1262IMLTRT]": "The current configuration does not include the footprint library 'SX1262IMLTRT' \u2014 U19",
+   "/|lib_symbol_issues|The current configuration does not include the symbol library 'Flipper Black Custom'|Symbol U1 [ESP32-S3]": "The current configuration does not include the symbol library 'Flipper Black Custom' \u2014 U1",
+   "/|lib_symbol_issues|The symbol library 'BGA725L6' was not found at 'F:/Downloads/BGA725L6/BGA725L6.lib'|Symbol U10 [BGA725L6]": "The symbol library 'BGA725L6' was not found at 'F:/Downloads/BGA725L6/BGA725L6.lib' \u2014 U10",
+   "/|lib_symbol_issues|The symbol library 'CC1101' was not found at 'F:/Downloads/CC1101/CC1101.lib'|Symbol U3 [CC1101]": "The symbol library 'CC1101' was not found at 'F:/Downloads/CC1101/CC1101.lib' \u2014 U3",
+   "/|lib_symbol_issues|The symbol library 'FS8205A' was not found at 'F:/Downloads/FS8205A/FS8205A.lib'|Symbol Q2 [FS8205A]": "The symbol library 'FS8205A' was not found at 'F:/Downloads/FS8205A/FS8205A.lib' \u2014 Q2",
+   "/|lib_symbol_issues|The symbol library 'JST-2' was not found at 'F:/Downloads/PHR-2/PHR-2.lib'|Symbol P1 [PHR-2]": "The symbol library 'JST-2' was not found at 'F:/Downloads/PHR-2/PHR-2.lib' \u2014 P1",
+   "/|lib_symbol_issues|The symbol library 'PE4259' was not found at 'F:/Downloads/PE4259/PE4259.lib'|Symbol U20 [PE4259]": "The symbol library 'PE4259' was not found at 'F:/Downloads/PE4259/PE4259.lib' \u2014 U20",
+   "/|lib_symbol_issues|The symbol library 'PESD5V0L4UG_115' was not found at 'F:/Downloads/PESD5V0L4UG_115/PESD5V0L4UG_115.lib'|Symbol U16 [PESD5V0L4UG,115]": "The symbol library 'PESD5V0L4UG_115' was not found at 'F:/Downloads/PESD5V0L4UG_115/PESD5V0L4UG_115.lib' \u2014 U16",
+   "/|lib_symbol_mismatch|Symbol 'AP2112K-3.3' doesn't match copy in library 'Regulator_Linear'|Symbol U17 [AP2112K-3.3]": "Symbol 'AP2112K-3.3' doesn't match copy in library 'Regulator_Linear' \u2014 U17",
+   "/|lib_symbol_mismatch|Symbol 'Crystal_GND24' doesn't match copy in library 'Device'|Symbol Y1 [Crystal_GND24]": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device' \u2014 Y1",
+   "/|lib_symbol_mismatch|Symbol 'Crystal_GND24' doesn't match copy in library 'Device'|Symbol Y2 [Crystal_GND24]": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device' \u2014 Y2",
+   "/|lib_symbol_mismatch|Symbol 'MAX-M8Q' doesn't match copy in library 'RF_GPS'|Symbol U8 [MAX-M8Q]": "Symbol 'MAX-M8Q' doesn't match copy in library 'RF_GPS' \u2014 U8",
+   "/|lib_symbol_mismatch|Symbol 'MCP23017x-x-SS' doesn't match copy in library 'Interface_Expansion'|Symbol U13 [MCP23017x-x-SS]": "Symbol 'MCP23017x-x-SS' doesn't match copy in library 'Interface_Expansion' \u2014 U13",
+   "/|lib_symbol_mismatch|Symbol 'SAFFB1G58KA0F0A' doesn't match copy in library 'Filter'|Symbol FL1 [SAFFB1G58KA0F0A]": "Symbol 'SAFFB1G58KA0F0A' doesn't match copy in library 'Filter' \u2014 FL1",
+   "/|lib_symbol_mismatch|Symbol 'SX1262IMLTRT' doesn't match copy in library 'RF'|Symbol U19 [SX1262IMLTRT]": "Symbol 'SX1262IMLTRT' doesn't match copy in library 'RF' \u2014 U19"
+  },
+  "errors": 25,
+  "warnings": 28,
+  "excluded": 0,
+  "top": [
+   {
+    "severity": "error",
+    "type": "endpoint_off_grid",
+    "message": "Symbol pin or wire end off connection grid",
+    "fix": "cosmetic: an item is off the 1.27 mm connection grid \u2014 sch_apply move it onto the grid so connections can't be missed"
+   },
+   {
+    "severity": "error",
+    "type": "endpoint_off_grid",
+    "message": "Symbol pin or wire end off connection grid",
+    "fix": "cosmetic: an item is off the 1.27 mm connection grid \u2014 sch_apply move it onto the grid so connections can't be missed"
+   },
+   {
+    "severity": "error",
+    "type": "endpoint_off_grid",
+    "message": "Symbol pin or wire end off connection grid \u2014 P1.2",
+    "fix": "cosmetic: an item is off the 1.27 mm connection grid \u2014 sch_apply move it onto the grid so connections can't be missed"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 2070100, 3835400",
+    "fix": "inspect it: render(target='schematic', crop=[217.41,368.54,247.41,398.54]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 2514600, 4102100",
+    "fix": "inspect it: render(target='schematic', crop=[236.46,395.21,266.46,425.21]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 3340100, 4064000",
+    "fix": "inspect it: render(target='schematic', crop=[319.01,388.86,349.01,418.86]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 3937000, 2463800",
+    "fix": "inspect it: render(target='schematic', crop=[378.7,231.38,408.7,261.38]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 4635500, 1117600",
+    "fix": "inspect it: render(target='schematic', crop=[448.55,99.3,478.55,129.3]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 546100, 2514600",
+    "fix": "inspect it: render(target='schematic', crop=[34.53,236.46,64.53,266.46]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 571500, 2514600",
+    "fix": "inspect it: render(target='schematic', crop=[39.61,236.46,69.61,266.46]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 596900, 2514600",
+    "fix": "inspect it: render(target='schematic', crop=[44.69,236.46,74.69,266.46]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 622300, 2514600",
+    "fix": "inspect it: render(target='schematic', crop=[44.69,236.46,74.69,266.46]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "four_way_junction",
+    "message": "Four items connected at 673100, 2514600",
+    "fix": "inspect it: render(target='schematic', crop=[52.31,232.65,82.31,262.65]), then fix with sch_apply"
+   },
+   {
+    "severity": "error",
+    "type": "multiple_net_names",
+    "message": "Both GPS_RXD and TP_UART_RX are attached to the same items; GPS_RXD will be used in the netlist \u2014 label GPS_RXD, label TP_UART_RX [escalated: two different net names are attached to one net \u2014 usually an unintended short (e.g. ISENSE tied to ISET)]",
+    "fix": "two names are the same net. If they should be separate, find the pin wired to both and sch_apply(ops=[{\"op\":\"disconnect\",\"pin\":\"REF.PIN\"},{\"op\":\"connect\",\"pin\":\"REF.PIN\",\"net\":\"<right net>\"}]); if they really are one net, keep a single label name"
+   },
+   {
+    "severity": "error",
+    "type": "pin_not_connected",
+    "message": "Pin not connected \u2014 Q2.8",
+    "fix": "sch_apply(ops=[{\"op\":\"connect\",\"pin\":\"Q2.8\",\"net\":\"<NET>\"}]) if Q2.8 (~) should be wired; if it is intentionally unused: sch_apply(ops=[{\"op\":\"no_connect\",\"pin\":\"Q2.8\"}])"
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 #PWR01.1 (net VDD33)",
+    "fix": "rail \"VDD33\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"VDD33\"}]); otherwise connect the regulator output pin to \"VDD33\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 #PWR0164.1 (net +5V)",
+    "fix": "rail \"+5V\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"+5V\"}]); otherwise connect the regulator output pin to \"+5V\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 #PWR03.1 (net GND)",
+    "fix": "rail \"GND\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"GND\"}]); otherwise connect the regulator output pin to \"GND\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 U1.2 (net Net-(C3-Pad1))",
+    "fix": "rail \"Net-(C3-Pad1)\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"Net-(C3-Pad1)\"}]); otherwise connect the regulator output pin to \"Net-(C3-Pad1)\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 U20.6 (net Net-(U20-~{CTRL{slash}}VDD))",
+    "fix": "rail \"Net-(U20-~{CTRL{slash}}VDD)\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"Net-(U20-~{CTRL{slash}}VDD)\"}]); otherwise connect the regulator output pin to \"Net-(U20-~{CTRL{slash}}VDD)\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 U7.5 (net Net-(U7-TVDD))",
+    "fix": "rail \"Net-(U7-TVDD)\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"Net-(U7-TVDD)\"}]); otherwise connect the regulator output pin to \"Net-(U7-TVDD)\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 U7.8 (net Net-(U7-AVDD))",
+    "fix": "rail \"Net-(U7-AVDD)\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"Net-(U7-AVDD)\"}]); otherwise connect the regulator output pin to \"Net-(U7-AVDD)\""
+   },
+   {
+    "severity": "error",
+    "type": "power_pin_not_driven",
+    "message": "Input Power pin not driven by any Output Power pins \u2014 U8.6 (net Net-(U8-V_BCKP))",
+    "fix": "rail \"Net-(U8-V_BCKP)\" has no power source in the schematic. If it comes from a connector/battery/regulator not modelled as a power output, flag it: sch_apply(ops=[{\"op\":\"pwr_flag\",\"net\":\"Net-(U8-V_BCKP)\"}]); otherwise connect the regulator output pin to \"Net-(U8-V_BCKP)\""
+   },
+   {
+    "severity": "error",
+    "type": "single_global_label",
+    "message": "Global label only appears once in the schematic \u2014 label GPIO45_STRAP",
+    "fix": "global label \"GPIO45_STRAP\" is used once \u2014 connect its partner pin to \"GPIO45_STRAP\" or use a local label"
+   },
+   {
+    "severity": "error",
+    "type": "single_global_label",
+    "message": "Global label only appears once in the schematic \u2014 label GPIO46_STRAP",
+    "fix": "global label \"GPIO46_STRAP\" is used once \u2014 connect its partner pin to \"GPIO46_STRAP\" or use a local label"
+   },
+   {
+    "severity": "warning",
+    "type": "footprint_link_issues",
+    "message": "The current configuration does not include the footprint library 'BGA725L6E6327' \u2014 U10",
+    "fix": "footprint library \"BGA725L6E6327\" is not in KiCad's library tables \u2014 library(action='repair', dry_run=false) restores KiCad's stock tables; for a project-local library add it to the project's fp-lib-table; or re-point U10 with sch_apply(ops=[{\"op\":\"set_field\",\"ref\":\"U10\",\"field\":\"Footprint\",\"value\":\"<Library:Footprint>\"}])"
+   },
+   {
+    "severity": "warning",
+    "type": "footprint_link_issues",
+    "message": "The current configuration does not include the footprint library 'CC1101 real' \u2014 U3",
+    "fix": "footprint library \"CC1101 real\" is not in KiCad's library tables \u2014 library(action='repair', dry_run=false) restores KiCad's stock tables; for a project-local library add it to the project's fp-lib-table; or re-point U3 with sch_apply(ops=[{\"op\":\"set_field\",\"ref\":\"U3\",\"field\":\"Footprint\",\"value\":\"<Library:Footprint>\"}])"
+   },
+   {
+    "severity": "warning",
+    "type": "footprint_link_issues",
+    "message": "The current configuration does not include the footprint library 'FS8205A' \u2014 Q2",
+    "fix": "footprint library \"FS8205A\" is not in KiCad's library tables \u2014 library(action='repair', dry_run=false) restores KiCad's stock tables; for a project-local library add it to the project's fp-lib-table; or re-point Q2 with sch_apply(ops=[{\"op\":\"set_field\",\"ref\":\"Q2\",\"field\":\"Footprint\",\"value\":\"<Library:Footprint>\"}])"
+   },
+   {
+    "severity": "warning",
+    "type": "footprint_link_issues",
+    "message": "The current configuration does not include the footprint library 'KiCad_Package coil' \u2014 AE1",
+    "fix": "footprint library \"KiCad_Package coil\" is not in KiCad's library tables \u2014 library(action='repair', dry_run=false) restores KiCad's stock tables; for a project-local library add it to the project's fp-lib-table; or re-point AE1 with sch_apply(ops=[{\"op\":\"set_field\",\"ref\":\"AE1\",\"field\":\"Footprint\",\"value\":\"<Library:Footprint>\"}])"
+   },
+   {
+    "severity": "warning",
+    "type": "footprint_link_issues",
+    "message": "The current configuration does not include the footprint library 'MEM2067-02-180-00-A_REVB' \u2014 J1",
+    "fix": "footprint library \"MEM2067-02-180-00-A_REVB\" is not in KiCad's library tables \u2014 library(action='repair', dry_run=false) restores KiCad's stock tables; for a project-local library add it to the project's fp-lib-table; or re-point J1 with sch_apply(ops=[{\"op\":\"set_field\",\"ref\":\"J1\",\"field\":\"Footprint\",\"value\":\"<Library:Footprint>\"}])"
+   }
+  ]
+ }
+}
