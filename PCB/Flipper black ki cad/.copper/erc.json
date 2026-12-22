@@ -1,0 +1,913 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T00:34:49",
+    "ignored_checks": [
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/aadf5baa-c41c-48f9-af5f-e274c89cf282",
+            "violations": [
+                {
+                    "description": "Four items connected at 546100, 2514600",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 5.08 mm",
+                            "pos": {
+                                "x": 49.53,
+                                "y": 251.46
+                            },
+                            "uuid": "2391127f-f537-4183-a7b6-42ca0c4bc931"
+                        },
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 247.65
+                            },
+                            "uuid": "6d82535f-9c84-43d6-9527-b62fd6959045"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 571500, 2514600",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 251.46
+                            },
+                            "uuid": "2c1a5b35-c671-4653-8682-e78a0c5414fc"
+                        },
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 57.15,
+                                "y": 251.46
+                            },
+                            "uuid": "4d094816-655e-4414-8254-2104d2baa8a9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 596900, 2514600",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 251.46
+                            },
+                            "uuid": "08fc2cfc-4e41-4312-be03-3562842f16ef"
+                        },
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 251.46
+                            },
+                            "uuid": "a18c2d01-38ac-48b0-a085-c4a9817f8105"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 622300, 2514600",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 251.46
+                            },
+                            "uuid": "08fc2cfc-4e41-4312-be03-3562842f16ef"
+                        },
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 251.46
+                            },
+                            "uuid": "8ff51d76-85ae-4a81-8ae5-c9849defa706"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 67.31
+                            },
+                            "uuid": "193cdba1-7ea5-462f-8d58-47b0e4097a49"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Four items connected at 673100, 2514600",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 247.65
+                            },
+                            "uuid": "435de4dc-149c-4b78-8fe7-df749489c106"
+                        },
+                        {
+                            "description": "Vertical Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 251.46
+                            },
+                            "uuid": "4d780be9-b8f7-46c9-88c5-67db260fb390"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 2 [VDD3P3, Power input, Line]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 80.01
+                            },
+                            "uuid": "14f9a6ef-cc70-46ef-83cf-3b8a9e093f25"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO45_STRAP'",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 140.97
+                            },
+                            "uuid": "23eb65a8-34e3-4b6c-b7ad-ebf810632c92"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO46_STRAP'",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 143.51
+                            },
+                            "uuid": "b270b19a-98a5-4b5a-adc2-d4793b68e536"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 68.58
+                            },
+                            "uuid": "76ef43f4-0e3e-4b6c-806c-87b869fab37b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0164 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 207.01,
+                                "y": 382.27
+                            },
+                            "uuid": "6e8a12db-00b9-4c1c-97fd-40052f7d4e69"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Four items connected at 2070100, 3835400",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 25.40 mm",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 383.54
+                            },
+                            "uuid": "e037e685-5fd5-454f-9633-c0a5dd0c1d4c"
+                        },
+                        {
+                            "description": "Vertical Wire, length 1.27 mm",
+                            "pos": {
+                                "x": 207.01,
+                                "y": 382.27
+                            },
+                            "uuid": "fdeef1c7-b4ca-4215-a60e-f18a4d5f061e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 2514600, 4102100",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 5.08 mm",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 410.21
+                            },
+                            "uuid": "b4257a03-02ab-4299-a419-2c25c9176ccf"
+                        },
+                        {
+                            "description": "Vertical Wire, length 10.16 mm",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 410.21
+                            },
+                            "uuid": "1cc82036-e35d-4404-a0c9-d93a6a0dbe72"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 Pin 8 [~, Passive, Line]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 425.45
+                            },
+                            "uuid": "d809cc7c-e516-4b70-a710-f280afbf7c9c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 23.876 mm",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 378.46
+                            },
+                            "uuid": "dc705f4e-3956-49d6-b18b-c20d21af4c93"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 1.016 mm",
+                            "pos": {
+                                "x": 271.78,
+                                "y": 381.0
+                            },
+                            "uuid": "8bd718aa-3215-4e07-94b7-07c47476f374"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol P1 Pin 2 [2, Passive, Line]",
+                            "pos": {
+                                "x": 272.796,
+                                "y": 381.0
+                            },
+                            "uuid": "cdee532a-475f-436f-9a4d-f1f0c22b1967"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 8 [AVDD, Power input, Line]",
+                            "pos": {
+                                "x": 334.01,
+                                "y": 259.08
+                            },
+                            "uuid": "0dadaece-36e9-4dff-9925-5343654eab07"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Four items connected at 3340100, 4064000",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 334.01,
+                                "y": 403.86
+                            },
+                            "uuid": "a470e1f7-7a39-4cd8-b879-9363391c2722"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 406.4
+                            },
+                            "uuid": "e3bd961f-3562-4e91-8a9c-60228a7dd7b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 5 [TVDD, Power input, Line]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 259.08
+                            },
+                            "uuid": "23d47b17-ec6c-42d1-b34e-119f6f043c35"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Four items connected at 3937000, 2463800",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 21.59 mm",
+                            "pos": {
+                                "x": 393.7,
+                                "y": 246.38
+                            },
+                            "uuid": "cc5a5e78-d36d-430a-914c-c2c6ea316740"
+                        },
+                        {
+                            "description": "Vertical Wire, length 1.27 mm",
+                            "pos": {
+                                "x": 393.7,
+                                "y": 245.11
+                            },
+                            "uuid": "e8709640-6138-4753-b79f-a2125e2bce95"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 4635500, 1117600",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 463.55,
+                                "y": 114.3
+                            },
+                            "uuid": "0d674f11-7ee1-4d84-ae55-baff9beb0de3"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 461.01,
+                                "y": 111.76
+                            },
+                            "uuid": "927bba80-ad9f-4049-be35-c34df534f24e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 6 [V_BCKP, Power input, Line]",
+                            "pos": {
+                                "x": 525.78,
+                                "y": 278.13
+                            },
+                            "uuid": "4f78adc0-55b9-4690-b97b-c7e477b65856"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Pin 6 [~{CTRL/}VDD, Power input, Line]",
+                            "pos": {
+                                "x": 562.61,
+                                "y": 110.49
+                            },
+                            "uuid": "d2b54f02-b949-462e-af29-4ecfb8a0ee44"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'CC1101 real'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [CC1101]",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 275.59
+                            },
+                            "uuid": "f6c3d93c-2bf2-42c7-ab84-2cfe4aa9e4e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'CC1101' was not found at 'F:/Downloads/CC1101/CC1101.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [CC1101]",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 275.59
+                            },
+                            "uuid": "f6c3d93c-2bf2-42c7-ab84-2cfe4aa9e4e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'MEM2067-02-180-00-A_REVB'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Micro_SD_Card_Det2]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 477.52
+                            },
+                            "uuid": "eb878f0f-d0b6-4d90-a723-0919c6934957"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y1 [Crystal_GND24]",
+                            "pos": {
+                                "x": 90.17,
+                                "y": 168.91
+                            },
+                            "uuid": "0465b165-ccf8-4aef-8e1e-89a0ba89607e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y2 [Crystal_GND24]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 255.27
+                            },
+                            "uuid": "94cffa03-d13d-4a6c-9984-7ed23c90c71b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Flipper Black Custom'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-S3]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 118.11
+                            },
+                            "uuid": "5e53ad60-25a3-446c-8efb-e83dab080628"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Both GPS_RXD and TP_UART_RX are attached to the same items; GPS_RXD will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPS_RXD'",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 138.43
+                            },
+                            "uuid": "365b89f7-5be9-4f90-9674-2a412e7f2ccb"
+                        },
+                        {
+                            "description": "Global Label 'TP_UART_RX'",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 138.43
+                            },
+                            "uuid": "74818778-245e-48d1-af5c-95662cef5cb5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FS8205A'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [FS8205A]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 420.37
+                            },
+                            "uuid": "bece98a7-8e7d-4f17-bcec-aa3e02e297b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'FS8205A' was not found at 'F:/Downloads/FS8205A/FS8205A.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [FS8205A]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 420.37
+                            },
+                            "uuid": "bece98a7-8e7d-4f17-bcec-aa3e02e297b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The symbol library 'JST-2' was not found at 'F:/Downloads/PHR-2/PHR-2.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol P1 [PHR-2]",
+                            "pos": {
+                                "x": 281.94,
+                                "y": 379.73
+                            },
+                            "uuid": "c91fb8fd-dd9d-47cd-be01-cd337d45566e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'AP2112K-3.3' doesn't match copy in library 'Regulator_Linear'",
+                    "items": [
+                        {
+                            "description": "Symbol U17 [AP2112K-3.3]",
+                            "pos": {
+                                "x": 354.33,
+                                "y": 406.4
+                            },
+                            "uuid": "f8f443a1-17a8-4d6a-93e3-01df28f83533"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'SX1262IMLTRT'",
+                    "items": [
+                        {
+                            "description": "Symbol U19 [SX1262IMLTRT]",
+                            "pos": {
+                                "x": 364.49,
+                                "y": 116.84
+                            },
+                            "uuid": "ff313cbe-0050-41e8-b08d-7f5f5d9d198f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'SX1262IMLTRT' doesn't match copy in library 'RF'",
+                    "items": [
+                        {
+                            "description": "Symbol U19 [SX1262IMLTRT]",
+                            "pos": {
+                                "x": 364.49,
+                                "y": 116.84
+                            },
+                            "uuid": "ff313cbe-0050-41e8-b08d-7f5f5d9d198f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'KiCad_Package coil'",
+                    "items": [
+                        {
+                            "description": "Symbol AE1 [Antenna_Loop]",
+                            "pos": {
+                                "x": 448.31,
+                                "y": 245.11
+                            },
+                            "uuid": "3b044044-f789-420c-a757-abfc149e4ba7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PESD5V0L4UG_115'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [PESD5V0L4UG,115]",
+                            "pos": {
+                                "x": 487.68,
+                                "y": 419.1
+                            },
+                            "uuid": "142140ba-9e27-4673-9cf9-ba627d4a8d92"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'PESD5V0L4UG_115' was not found at 'F:/Downloads/PESD5V0L4UG_115/PESD5V0L4UG_115.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [PESD5V0L4UG,115]",
+                            "pos": {
+                                "x": 487.68,
+                                "y": 419.1
+                            },
+                            "uuid": "142140ba-9e27-4673-9cf9-ba627d4a8d92"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'MAX-M8Q' doesn't match copy in library 'RF_GPS'",
+                    "items": [
+                        {
+                            "description": "Symbol U8 [MAX-M8Q]",
+                            "pos": {
+                                "x": 525.78,
+                                "y": 295.91
+                            },
+                            "uuid": "721b039d-c1bd-41b0-b27c-30aa7e2fdb43"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [SW_Push]",
+                            "pos": {
+                                "x": 544.83,
+                                "y": 378.46
+                            },
+                            "uuid": "2ce4ac4a-28a4-4d97-8b9b-1434baaca8f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW6 [SW_Push]",
+                            "pos": {
+                                "x": 546.1,
+                                "y": 406.4
+                            },
+                            "uuid": "5bd8215d-df75-4ce1-9f6a-2a7f507f80f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PE4259'",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [PE4259]",
+                            "pos": {
+                                "x": 549.91,
+                                "y": 118.11
+                            },
+                            "uuid": "f310f14d-1702-440f-bf80-f5b1e427ac3a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'PE4259' was not found at 'F:/Downloads/PE4259/PE4259.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol U20 [PE4259]",
+                            "pos": {
+                                "x": 549.91,
+                                "y": 118.11
+                            },
+                            "uuid": "f310f14d-1702-440f-bf80-f5b1e427ac3a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 [SW_Push]",
+                            "pos": {
+                                "x": 589.28,
+                                "y": 378.46
+                            },
+                            "uuid": "d5c45637-6972-4087-8a6e-70ffbdc70c19"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW7 [SW_Push]",
+                            "pos": {
+                                "x": 589.28,
+                                "y": 406.4
+                            },
+                            "uuid": "0f9edce2-669f-48a2-980c-c3d4585894c2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'SAFFB1G58KA0F0A' doesn't match copy in library 'Filter'",
+                    "items": [
+                        {
+                            "description": "Symbol FL1 [SAFFB1G58KA0F0A]",
+                            "pos": {
+                                "x": 635.0,
+                                "y": 312.42
+                            },
+                            "uuid": "ced845d9-ae34-4893-b1f0-f7b35b506494"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 [SW_Push]",
+                            "pos": {
+                                "x": 637.54,
+                                "y": 379.73
+                            },
+                            "uuid": "5e42721d-2032-4df0-bdf8-4fab61431b86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'PTS645SH43SMTR92LFS buttons'",
+                    "items": [
+                        {
+                            "description": "Symbol SW8 [SW_Push]",
+                            "pos": {
+                                "x": 637.54,
+                                "y": 407.67
+                            },
+                            "uuid": "1eb73237-afa0-4005-9162-57cd693516d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'BGA725L6E6327'",
+                    "items": [
+                        {
+                            "description": "Symbol U10 [BGA725L6]",
+                            "pos": {
+                                "x": 681.99,
+                                "y": 309.88
+                            },
+                            "uuid": "f7f24871-0153-466d-818d-4d9209ad3891"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The symbol library 'BGA725L6' was not found at 'F:/Downloads/BGA725L6/BGA725L6.lib'",
+                    "items": [
+                        {
+                            "description": "Symbol U10 [BGA725L6]",
+                            "pos": {
+                                "x": 681.99,
+                                "y": 309.88
+                            },
+                            "uuid": "f7f24871-0153-466d-818d-4d9209ad3891"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'MCP23017x-x-SS' doesn't match copy in library 'Interface_Expansion'",
+                    "items": [
+                        {
+                            "description": "Symbol U13 [MCP23017x-x-SS]",
+                            "pos": {
+                                "x": 787.4,
+                                "y": 138.43
+                            },
+                            "uuid": "9e6cd673-a1c6-439e-93c5-b83b20b0ff84"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "Flipper black ki cad.kicad_sch"
+}
