@@ -14049,7 +14049,7 @@
 	)
 	(text "ESD Protection"
 		(exclude_from_sim no)
-		(at 487.68 401.574 0)
+		(at 487.68 400.304 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -14181,7 +14181,7 @@
 	)
 	(text "D-"
 		(exclude_from_sim no)
-		(at 477.774 423.164 0)
+		(at 477.774 421.894 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14313,7 +14313,7 @@
 	)
 	(text "D+"
 		(exclude_from_sim no)
-		(at 478.028 413.004 0)
+		(at 478.028 411.734 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16569,7 +16569,7 @@
 	)
 	(wire
 		(pts
-			(xy 452.12 424.18) (xy 480.06 424.18)
+			(xy 452.12 422.91) (xy 480.06 422.91)
 		)
 		(stroke
 			(width 0)
@@ -17449,7 +17449,7 @@
 	)
 	(wire
 		(pts
-			(xy 455.93 389.89) (xy 455.93 414.02)
+			(xy 455.93 389.89) (xy 455.93 412.75)
 		)
 		(stroke
 			(width 0)
@@ -18359,7 +18359,7 @@
 	)
 	(polyline
 		(pts
-			(xy 467.36 426.72) (xy 467.36 431.8)
+			(xy 467.36 425.45) (xy 467.36 430.53)
 		)
 		(stroke
 			(width 1)
@@ -18619,7 +18619,7 @@
 	)
 	(polyline
 		(pts
-			(xy 502.92 403.86) (xy 502.92 398.78)
+			(xy 502.92 402.59) (xy 502.92 397.51)
 		)
 		(stroke
 			(width 1)
@@ -18659,7 +18659,7 @@
 	)
 	(wire
 		(pts
-			(xy 455.93 414.02) (xy 480.06 414.02)
+			(xy 455.93 412.75) (xy 480.06 412.75)
 		)
 		(stroke
 			(width 0)
@@ -19019,7 +19019,7 @@
 	)
 	(polyline
 		(pts
-			(xy 472.44 398.78) (xy 472.44 403.86)
+			(xy 472.44 397.51) (xy 472.44 402.59)
 		)
 		(stroke
 			(width 1)
@@ -19799,7 +19799,7 @@
 	)
 	(wire
 		(pts
-			(xy 452.12 384.81) (xy 452.12 424.18)
+			(xy 452.12 384.81) (xy 452.12 422.91)
 		)
 		(stroke
 			(width 0)
@@ -19879,7 +19879,7 @@
 	)
 	(polyline
 		(pts
-			(xy 467.36 398.78) (xy 467.36 411.48)
+			(xy 467.36 397.51) (xy 467.36 410.21)
 		)
 		(stroke
 			(width 1)
@@ -21619,7 +21619,7 @@
 	)
 	(polyline
 		(pts
-			(xy 485.14 398.78) (xy 508 398.78)
+			(xy 485.14 397.51) (xy 508 397.51)
 		)
 		(stroke
 			(width 1)
@@ -21699,7 +21699,7 @@
 	)
 	(polyline
 		(pts
-			(xy 467.36 398.78) (xy 490.22 398.78)
+			(xy 467.36 397.51) (xy 490.22 397.51)
 		)
 		(stroke
 			(width 1)
@@ -21789,7 +21789,7 @@
 	)
 	(polyline
 		(pts
-			(xy 508 431.8) (xy 467.36 431.8)
+			(xy 508 430.53) (xy 467.36 430.53)
 		)
 		(stroke
 			(width 1)
@@ -22179,7 +22179,7 @@
 	)
 	(polyline
 		(pts
-			(xy 472.44 403.86) (xy 502.92 403.86)
+			(xy 472.44 402.59) (xy 502.92 402.59)
 		)
 		(stroke
 			(width 1)
@@ -22999,7 +22999,7 @@
 	)
 	(polyline
 		(pts
-			(xy 508 398.78) (xy 508 431.8)
+			(xy 508 397.51) (xy 508 430.53)
 		)
 		(stroke
 			(width 1)
@@ -23019,7 +23019,7 @@
 	)
 	(polyline
 		(pts
-			(xy 467.36 416.56) (xy 467.36 421.64)
+			(xy 467.36 415.29) (xy 467.36 420.37)
 		)
 		(stroke
 			(width 1)
@@ -24245,7 +24245,7 @@
 	)
 	(global_label "USB_DN"
 		(shape input)
-		(at 495.3 424.18 0)
+		(at 495.3 422.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -24255,7 +24255,7 @@
 		)
 		(uuid "4cc19d09-f252-46bc-88ef-ea5bfdded09c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 505.6633 424.18 0)
+			(at 505.6633 422.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25828,7 +25828,7 @@
 	)
 	(global_label "USB_DP"
 		(shape input)
-		(at 495.3 414.02 0)
+		(at 495.3 412.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -25838,7 +25838,7 @@
 		)
 		(uuid "c87188e6-6555-492a-8eea-39120b7e9e1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 505.6028 414.02 0)
+			(at 505.6028 412.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28837,7 +28837,7 @@
 	)
 	(symbol
 		(lib_id "PESD5V0L4UG_115:PESD5V0L4UG,115")
-		(at 487.68 419.1 0)
+		(at 487.68 417.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28847,7 +28847,7 @@
 		(dnp no)
 		(uuid "142140ba-9e27-4673-9cf9-ba627d4a8d92")
 		(property "Reference" "U16"
-			(at 487.68 408.432 0)
+			(at 487.68 407.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28857,7 +28857,7 @@
 			)
 		)
 		(property "Value" "PESD5V0L4UG,115"
-			(at 487.68 410.464 0)
+			(at 487.68 409.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28867,7 +28867,7 @@
 			)
 		)
 		(property "Footprint" "PESD5V0L4UG_115:SOT65P210X110-5N"
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28879,7 +28879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28891,7 +28891,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28902,7 +28902,7 @@
 			)
 		)
 		(property "PARTREV" "04"
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28914,7 +28914,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28926,7 +28926,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.1mm"
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28938,7 +28938,7 @@
 			)
 		)
 		(property "MANUFACTURER" "NEXPERIA"
-			(at 487.68 419.1 0)
+			(at 487.68 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37041,7 +37041,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 480.06 419.1 270)
+		(at 480.06 417.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37051,7 +37051,7 @@
 		(dnp no)
 		(uuid "5a13a256-96aa-4dc1-a3c6-8f918bcda377")
 		(property "Reference" "#PWR0189"
-			(at 473.71 419.1 0)
+			(at 473.71 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37062,7 +37062,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 477.266 419.1 90)
+			(at 477.266 417.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37073,7 +37073,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 480.06 419.1 0)
+			(at 480.06 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37084,7 +37084,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 480.06 419.1 0)
+			(at 480.06 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37095,7 +37095,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 480.06 419.1 0)
+			(at 480.06 417.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
